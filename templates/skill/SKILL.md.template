@@ -1,0 +1,22 @@
+---
+name: skill-name
+description: Clear description of what this skill does and when to use it.
+version: 1.0.0
+---
+# Skill Name
+Brief description of what this skill does.
+## Variables
+- `input`: $1 - Main input parameter (required)
+## Instructions
+1. Step one
+2. Step two
+3. Step three
+## Relevant Files
+- `path/to/file` - Why it's relevant
+## Report
+```json
+{
+  "result": "description",
+  "output_path": "path/to/output"
+}
+```
